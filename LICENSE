@@ -1,0 +1,100 @@
+DBTab 免费使用许可协议
+DBTab Freeware License
+
+Copyright © 2026 DBTab. All rights reserved.
+协议版本 1.0
+
+个人和企业内部使用均免费。未经事先书面许可，不得转售、捆绑或向第三方再分发。
+请在使用前阅读以下条款，尤其是第 2 条的限制和第 5 条的风险说明。
+
+1. 免费使用
+
+DBTab 授予你一项非独占、免费的许可。个人可以在自己的设备上安装和使用
+DBTab。企业及其他组织可以在内部部署并允许本组织人员为内部业务使用
+DBTab，包括营利性业务。为此可以制作必要的安装副本和备份。
+本许可适用于随附本协议的版本，不收取软件许可费。
+
+2. 分发限制
+
+未经 DBTab 事先书面许可，不得转售、出租、转授权或将 DBTab 与其他产品
+或服务捆绑提供，也不得以任何形式向第三方再分发 DBTab、安装包或其修改版。
+这包括免费镜像、重新打包和上传到第三方下载站。第 1 条允许的组织内部
+部署不受此限。欢迎分享官方下载页的链接。
+
+3. 权利归属
+
+DBTab 为闭源软件。除本协议明确授予的权利外，权利人保留其余权利。
+本协议不授予获取、修改或发布 DBTab 专有源代码的权利。请保留软件随附的
+版权、许可及归属声明。本协议不改变你对自己的数据、SQL 和报表享有的权利。
+
+4. 第三方组件和法定权利
+
+第三方组件适用各自的许可。相关声明和源码获取方式见随附的
+THIRD_PARTY_NOTICES.txt。若条款冲突，就该组件以其许可为准。
+本协议不限制适用法律规定不能排除或限制的权利。
+
+5. 使用风险
+
+数据库操作可能修改或删除数据。请在执行前核对目标连接和语句，备份重要数据。
+在适用法律允许的范围内，软件按现状提供，不保证无故障或适合特定用途。
+本条不免除或限制依法不得排除的责任，包括因故意或重大过失造成的财产损失
+以及造成人身损害的责任。
+
+6. 接受许可
+
+安装或使用 DBTab 表示你同意本协议。若不同意，请停止安装和使用。
+
+────────────────────────────────────────────────────────────────────
+
+DBTab Freeware License • Version 1.0
+
+Personal use and internal business use are free. Prior written permission
+is required for resale, bundling or redistribution to third parties.
+Please read the restrictions in section 2 and the risks in section 5.
+
+1. Free use
+
+DBTab grants a non-exclusive, royalty-free license to install and use the
+accompanying version of DBTab. Individuals may use it on their own devices.
+Businesses and other organizations may deploy it internally for use by
+their personnel in their own operations, including commercial operations.
+Necessary installation copies and backups are permitted.
+
+2. Distribution restrictions
+
+Without prior written permission from DBTab, you may not resell, rent,
+sublicense or bundle DBTab with other products or services, or redistribute
+DBTab, its installers or modified copies to third parties. This includes
+free mirrors, repackaging and uploads to third-party download sites.
+Internal deployment under section 1 is permitted. You are welcome to
+share links to the official download page.
+
+3. Ownership
+
+DBTab is proprietary, closed-source software. The rights holder reserves
+all rights not expressly granted. This agreement grants no right to
+obtain, modify or publish DBTab's proprietary source code. Retain the
+accompanying copyright, license and attribution notices. Your rights in
+your data, SQL and reports are unaffected.
+
+4. Third-party components and statutory rights
+
+Third-party components remain subject to their own licenses. See the
+accompanying THIRD_PARTY_NOTICES.txt for notices and source availability.
+In case of conflict, those licenses control for their respective components.
+This agreement does not limit rights that cannot be waived under applicable law.
+
+5. Risks
+
+Database operations can change or delete data. Check the target connection
+and statements before execution and back up important data. To the extent
+permitted by applicable law, DBTab is provided as is, without a guarantee
+of uninterrupted operation or fitness for a particular purpose. Nothing
+here excludes or limits liability that cannot lawfully be excluded or
+limited, including liability for personal injury or property damage caused
+by willful misconduct or gross negligence.
+
+6. Acceptance
+
+By installing or using DBTab you agree to this license. If you do not
+agree, do not install or use DBTab.

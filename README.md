@@ -1,0 +1,36 @@
+<p align="center"><img src="./dbtab.png" width="92" height="92" alt="DBTab"></p>
+<h1 align="center">DBTab</h1>
+<p align="center">在一个桌面应用里写 SQL、编辑数据、制作报表。</p>
+<p align="center"><a href="https://github.com/lyuangg/dbtab-releases/releases">下载版本</a> · <a href="https://github.com/lyuangg/dbtab-releases/issues">反馈问题</a> · <a href="./LICENSE">使用许可</a></p>
+
+DBTab 支持 MySQL、MariaDB、PostgreSQL 和 SQLite，提供简体中文和英文界面。个人及企业内部均可免费使用。
+
+## 下载安装
+
+在 [Releases](https://github.com/lyuangg/dbtab-releases/releases) 选择版本，下载名称中含有 `macOS-universal` 的 ZIP，解压后将 **DBTab.app** 拖到「应用程序」。通用版适用于 Apple 芯片和 Intel Mac。最低系统要求及签名状态见对应版本说明。
+
+GitHub 自动生成的 Source code 压缩包仅含本页、图标和许可文件。要运行 DBTab，请下载版本附件中的应用包。
+
+## 用 DBTab 做什么
+
+- **查询数据**。在不同连接间切换，使用表名、列名补全，查看执行计划，对比多个查询结果。
+- **编辑数据**。筛选结果、修改单元格，在提交前确认生成的 SQL。常用连接可设为只读。
+- **查看表结构**。浏览字段、索引和外键关系，生成 ER 图。MySQL 还支持可视化改表。
+- **制作报表**。把 SQL 结果做成表格或图表，添加筛选条件，保存为本地 YAML 文件。
+- **按需使用 AI**。可以接入自己的模型服务，辅助解释 SQL 或生成报表。日常数据库操作无需配置 AI。
+
+## 数据与隐私
+
+连接信息、查询历史和工作区状态保存在本机。保存的数据库密码和模型密钥会写入本地配置数据库，未单独加密。请保护好本机账户、配置目录和备份。
+
+使用 AI 时，问题、表结构、编辑器内容及工具返回的查询结果等可能发给你配置的服务。处理敏感数据前，请确认服务和数据范围符合你的授权。使用外部 MCP 客户端前，请检查允许其访问的数据库连接。
+
+遇到问题时可[提交反馈](https://github.com/lyuangg/dbtab-releases/issues/new)。请附上系统版本、DBTab 版本、数据库类型和复现步骤。请先移除密码、密钥、连接地址和真实业务数据。
+
+## 使用许可
+
+DBTab 为闭源软件。个人和企业内部使用免费，包括企业内部的商业用途。未经事先书面许可，不得转售、捆绑或向第三方再分发。欢迎分享官方下载页链接。
+
+[中英文许可全文](./LICENSE) · [第三方许可及源码获取方式](./THIRD_PARTY_NOTICES.txt)
+
+Copyright © 2026 DBTab. All rights reserved.
