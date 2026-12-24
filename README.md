@@ -7,7 +7,14 @@ DBTab 支持 MySQL、MariaDB、PostgreSQL 和 SQLite，提供简体中文和英�
 
 ## 下载安装
 
-在 [Releases](https://github.com/lyuangg/dbtab-releases/releases) 选择版本，下载名称中含有 `macOS-universal` 的 ZIP，解压后将 **DBTab.app** 拖到「应用程序」。通用版适用于 Apple 芯片和 Intel Mac。最低系统要求及签名状态见对应版本说明。
+打开苹果菜单  →「关于本机」，按芯片或处理器型号在 [Releases](https://github.com/lyuangg/dbtab-releases/releases) 中选择一个安装包。
+
+| 关于本机显示 | 下载文件名后缀 |
+| --- | --- |
+| Apple 芯片（M 系列） | `macOS-arm64.zip` |
+| Intel 处理器 | `macOS-x64.zip` |
+
+解压后将 **DBTab.app** 拖到「应用程序」。最低系统要求及签名状态见对应版本说明。
 
 GitHub 自动生成的 Source code 压缩包仅含本页、图标和许可文件。要运行 DBTab，请下载版本附件中的应用包。
 
