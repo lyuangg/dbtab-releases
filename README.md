@@ -7,14 +7,17 @@ DBTab 支持 MySQL、MariaDB、PostgreSQL 和 SQLite，提供简体中文和英�
 
 ## 下载安装
 
-打开苹果菜单  →「关于本机」，按芯片或处理器型号在 [Releases](https://github.com/lyuangg/dbtab-releases/releases) 中选择一个安装包。
+在 [Releases](https://github.com/lyuangg/dbtab-releases/releases) 中按系统和处理器选择 ZIP。系统要求、签名状态和校验方法见对应版本说明。
 
-| 关于本机显示 | 下载文件名后缀 |
-| --- | --- |
-| Apple 芯片（M 系列） | `macOS-arm64.zip` |
-| Intel 处理器 | `macOS-x64.zip` |
+| 系统 | 处理器 | 下载文件名后缀 |
+| --- | --- | --- |
+| Windows | Intel 或 AMD 64 位 | `Windows-x64.zip` |
+| Windows | ARM64（如高通骁龙） | `Windows-arm64.zip` |
+| macOS | Apple 芯片（M 系列） | `macOS-arm64.zip` |
+| macOS | Intel | `macOS-x64.zip` |
 
-解压后将 **DBTab.app** 拖到「应用程序」。最低系统要求及签名状态见对应版本说明。
+- **Windows**　解压后运行 **DBTab.exe**。当前 Windows 预览版未做代码签名，尚未在 Windows 实机上测试。
+- **macOS**　可在苹果菜单  →「关于本机」查看芯片型号。解压后将 **DBTab.app** 拖到「应用程序」。
 
 GitHub 自动生成的 Source code 压缩包仅含本页、图标和许可文件。要运行 DBTab，请下载版本附件中的应用包。
 
@@ -38,6 +41,8 @@ GitHub 自动生成的 Source code 压缩包仅含本页、图标和许可文件
 
 DBTab 为闭源软件。个人和企业内部使用免费，包括企业内部的商业用途。未经事先书面许可，不得转售、捆绑或向第三方再分发。欢迎分享官方下载页链接。
 
-[中英文许可全文](./LICENSE) · [第三方许可及源码获取方式](./THIRD_PARTY_NOTICES.txt)
+[中英文许可全文](./LICENSE) · [macOS 第三方许可及源码获取方式](./THIRD_PARTY_NOTICES.txt)
+
+Windows 版的第三方许可及源码获取方式见对应 ZIP 内的 `THIRD_PARTY_NOTICES.txt`。
 
 Copyright © 2026 DBTab. All rights reserved.
