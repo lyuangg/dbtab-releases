@@ -1,5 +1,10 @@
 <p align="center"><img src="./dbtab.png" width="92" height="92" alt="DBTab"></p>
 <h1 align="center">DBTab</h1>
+<p align="center">
+  <a href="https://github.com/lyuangg/dbtab-releases/releases">
+    <img src="https://img.shields.io/github/downloads/lyuangg/dbtab-releases/total?style=flat-square&amp;label=%E7%B4%AF%E8%AE%A1%E4%B8%8B%E8%BD%BD&amp;color=007ec6" alt="累计下载" title="所有发布附件的累计下载次数，包含校验文件">
+  </a>
+</p>
 <p align="center">在一个桌面应用里写 SQL、编辑数据、制作报表。</p>
 <p align="center"><a href="https://github.com/lyuangg/dbtab-releases/releases">下载版本</a> · <a href="https://github.com/lyuangg/dbtab-releases/issues">反馈问题</a> · <a href="./LICENSE">使用许可</a></p>
 
