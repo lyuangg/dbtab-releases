@@ -10,6 +10,8 @@
 
 DBTab 支持 MySQL、MariaDB、PostgreSQL 和 SQLite，提供简体中文和英文界面。个人及企业内部均可免费使用。
 
+![DBTab 主界面，展示连接列表、添加连接入口、快捷操作和键盘快捷键](./dbtab-screenshot.png)
+
 ## 下载安装
 
 在 [Releases](https://github.com/lyuangg/dbtab-releases/releases) 中按系统和处理器选择应用包。系统要求、签名状态和校验方法见对应版本说明。
